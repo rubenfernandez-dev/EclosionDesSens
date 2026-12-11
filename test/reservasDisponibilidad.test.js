@@ -140,7 +140,7 @@ function reservar(fecha_reserva, hora_reserva) {
       email: 'test@example.com',
       fecha_reserva,
       hora_reserva,
-      tipo_masaje: 'Masaje Combinado (90 min)'
+      tipo_masaje: 'Masaje Clásico Completo (75 min)'
     })
   });
 }

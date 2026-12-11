@@ -97,10 +97,15 @@
                             <optgroup label="Masajes de bienestar" data-i18n-attr="services.wellness_title" data-i18n-attr-name="label">
                                 <option value="Masaje Clásico Completo (75 min)" data-i18n="reservas.masaje_clasico">Masaje Clásico · 75 min · 90 CHF</option>
                                 <option value="Masaje Clásico Espalda Nuca (50 min)" data-i18n="reservas.masaje_espalda-nuca">Masaje de Espalda y Cuello · 50 min · 70 CHF</option>
-                                <option value="Masaje Combinado (90 min)" data-i18n="reservas.masaje_combinado">Combinación de Masajes · 90 min · 110 CHF</option>
                             </optgroup>
                             <optgroup label="Masaje deportivo" data-i18n-attr="services.sport_title" data-i18n-attr-name="label">
                                 <option value="Masaje Deportivo  (45 min)" data-i18n="reservas.masaje_deportivo">Masaje deportivo · 45 min · 60 CHF</option>
+                            </optgroup>
+                            <optgroup label="Previa consulta" data-i18n-attr="reservas.consult_group" data-i18n-attr-name="label" disabled>
+                                <option data-i18n="reservas.consult_abdominal">Masaje abdominal · duración y tarifa a consultar</option>
+                                <option data-i18n="reservas.consult_uterino">Masaje uterino · duración y tarifa a consultar</option>
+                                <option data-i18n="reservas.consult_prenatal">Masaje prenatal · 75 min · 110 CHF</option>
+                                <option data-i18n="reservas.consult_posnatal">Masaje posnatal · 75 min · 110 CHF</option>
                             </optgroup>
                         </select>
                         <p class="booking-consult-short"><a href="#masajes-consulta" data-i18n="reservas.consult_title">Otros masajes, previa consulta</a></p>
@@ -153,10 +158,12 @@
 
                 <aside class="info-card booking-consult" id="masajes-consulta" aria-labelledby="booking-consult-title">
                     <h3 id="booking-consult-title" data-i18n="reservas.consult_title">Otros masajes, previa consulta</h3>
-                    <p data-i18n="reservas.consult_help">Consulta con Ariane la disponibilidad, la duración y la tarifa de estas sesiones.</p>
+                    <p data-i18n="reservas.consult_help">Contacta con Ariane para concertar estas sesiones. Para el masaje prenatal y posnatal, prevé unas dos horas en total.</p>
                     <ul class="booking-consult-links">
-                        <li><a href="masaje-abdominal.html" data-i18n="reservas.consult_abdomen">Masaje abdominal y uterino</a></li>
-                        <li><a href="masajes-pre-postnatales.html" data-i18n="services.perinatal_title">Masajes pre y postnatales</a></li>
+                        <li><a href="masaje-abdominal.html#masaje-abdominal" data-i18n="reservas.consult_abdominal">Masaje abdominal · duración y tarifa a consultar</a></li>
+                        <li><a href="masaje-abdominal.html#masaje-uterino" data-i18n="reservas.consult_uterino">Masaje uterino · duración y tarifa a consultar</a></li>
+                        <li><a href="masajes-pre-postnatales.html#masaje-prenatal" data-i18n="reservas.consult_prenatal">Masaje prenatal · 75 min · 110 CHF</a></li>
+                        <li><a href="masajes-pre-postnatales.html#masaje-posnatal" data-i18n="reservas.consult_posnatal">Masaje posnatal · 75 min · 110 CHF</a></li>
                     </ul>
                     <a class="btn btn-secondary" href="contacto.html#contactoForm" data-i18n="reservas.consult_contact">Consultar con Ariane</a>
                 </aside>

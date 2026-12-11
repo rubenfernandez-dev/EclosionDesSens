@@ -588,12 +588,15 @@
       "masaje_clasico": "Masaje Clásico · 75 min · 90 CHF",
       "masaje_deportivo": "Masaje deportivo · 45 min · 60 CHF",
       "masaje_espalda-nuca": "Masaje de Espalda y Cuello · 50 min · 70 CHF",
-      "masaje_combinado": "Combinación de Masajes · 90 min · 110 CHF",
       "online_label": "Masajes con reserva en línea",
       "consult_title": "Otros masajes, previa consulta",
-      "consult_help": "Consulta con Ariane la disponibilidad, la duración y la tarifa de estas sesiones.",
+      "consult_help": "Contacta con Ariane para concertar estas sesiones. Para el masaje prenatal y posnatal, prevé unas dos horas en total.",
       "consult_contact": "Consultar con Ariane",
-      "consult_abdomen": "Masaje abdominal y uterino"
+      "consult_group": "Previa consulta",
+      "consult_abdominal": "Masaje abdominal · duración y tarifa a consultar",
+      "consult_uterino": "Masaje uterino · duración y tarifa a consultar",
+      "consult_prenatal": "Masaje prenatal · 75 min · 110 CHF",
+      "consult_posnatal": "Masaje posnatal · 75 min · 110 CHF"
     },
     "contacto": {
       "page_title": "Contacto",
@@ -1386,12 +1389,15 @@
       "masaje_clasico": "Massage Classique · 75 min · 90 CHF",
       "masaje_deportivo": "Massage sportif · 45 min · 60 CHF",
       "masaje_espalda-nuca": "Massage dos-nuque · 50 min · 70 CHF",
-      "masaje_combinado": "Combinaison de massages · 90 min · 110 CHF",
       "online_label": "Massages réservables en ligne",
       "consult_title": "Autres massages, sur demande",
-      "consult_help": "Contactez Ariane pour connaître les disponibilités, la durée et le tarif de ces séances.",
+      "consult_help": "Contactez Ariane pour prendre rendez-vous. Prévoyez environ deux heures au total pour un massage prénatal ou postnatal.",
       "consult_contact": "Contacter Ariane",
-      "consult_abdomen": "Massage du ventre et de l’utérus"
+      "consult_group": "Sur demande",
+      "consult_abdominal": "Massage du ventre · durée et tarif sur demande",
+      "consult_uterino": "Massage de l’utérus · durée et tarif sur demande",
+      "consult_prenatal": "Massage prénatal · 75 min · 110 CHF",
+      "consult_posnatal": "Massage postnatal · 75 min · 110 CHF"
     },
     "contacto": {
       "page_title": "Contact",
@@ -2183,12 +2189,15 @@
       "masaje_clasico": "Klassische Massage · 75 min · 90 CHF",
       "masaje_deportivo": "Sportmassage · 45 min · 60 CHF",
       "masaje_espalda-nuca": "Rücken-Nacken-Massage · 50 min · 70 CHF",
-      "masaje_combinado": "Kombinationsmassage · 90 min · 110 CHF",
       "online_label": "Online buchbare Massagen",
       "consult_title": "Weitere Massagen auf Anfrage",
-      "consult_help": "Fragen Sie Ariane nach verfügbaren Terminen, Dauer und Preis dieser Massagen.",
+      "consult_help": "Kontaktieren Sie Ariane für einen Termin. Planen Sie für eine Massage vor oder nach der Geburt insgesamt etwa zwei Stunden ein.",
       "consult_contact": "Ariane kontaktieren",
-      "consult_abdomen": "Bauch- und Gebärmuttermassage"
+      "consult_group": "Auf Anfrage",
+      "consult_abdominal": "Bauchmassage · Dauer und Preis auf Anfrage",
+      "consult_uterino": "Gebärmuttermassage · Dauer und Preis auf Anfrage",
+      "consult_prenatal": "Schwangerschaftsmassage · 75 Min. · 110 CHF",
+      "consult_posnatal": "Massage nach der Geburt · 75 Min. · 110 CHF"
     },
     "contacto": {
       "page_title": "Kontakt",

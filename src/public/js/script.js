@@ -347,7 +347,9 @@ function crearCalendarioReservas(fechaInput) {
 if (reservaForm) {
   const massageSelect = document.getElementById('tipo_masaje');
   const requestedMassage = new URLSearchParams(location.search).get('masaje');
-  if (requestedMassage && [...massageSelect.options].some((option) => option.value === requestedMassage)) {
+  if (requestedMassage && [...massageSelect.options].some((option) =>
+    option.value === requestedMassage && !option.matches(':disabled')
+  )) {
     massageSelect.value = requestedMassage;
   }
 

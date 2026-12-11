@@ -3,8 +3,7 @@
 const TIPOS_MASAJE_VALIDOS = [
   'Masaje Clásico Completo (75 min)',
   'Masaje Clásico Espalda Nuca (50 min)',
-  'Masaje Deportivo  (45 min)',
-  'Masaje Combinado (90 min)'
+  'Masaje Deportivo  (45 min)'
 ];
 
 const FECHA_REGEX = /^\d{4}-\d{2}-\d{2}$/;

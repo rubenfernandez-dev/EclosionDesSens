@@ -69,6 +69,7 @@ test('esTipoMasajeValido solo acepta el catálogo del formulario público', () =
     assert.equal(esTipoMasajeValido(tipo), true);
   }
   assert.equal(esTipoMasajeValido('Masaje Inventado (999 min)'), false);
+  assert.equal(esTipoMasajeValido('Masaje Combinado (90 min)'), false);
   assert.equal(esTipoMasajeValido(''), false);
 });
 
