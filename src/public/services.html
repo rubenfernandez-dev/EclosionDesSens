@@ -13,9 +13,9 @@
     <meta property="og:description" content="Masajes profesionales diseñados para tu bienestar: relajación, recuperación deportiva y terapia especializada.">
     <meta property="og:url" content="https://eclosiondessens.ch/services.html">
     <meta property="og:image" content="https://eclosiondessens.ch/img/masaje.espalda.jpeg">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="stylesheet" href="css/styles.css?v=13">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -36,7 +36,7 @@
                 </button>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="index.html" data-i18n="nav.inicio">Inicio</a></li>
-                    <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Quiénes somos</a></li>
+                    <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Sobre mí</a></li>
                     <li><a href="services.html" class="active" data-i18n="nav.servicios">Servicios</a></li>
                     <li><a href="galeria.html" data-i18n="nav.galeria">Galería</a></li>
                     <li><a href="reservas.html" data-i18n="nav.reservas">Reservas</a></li>
@@ -46,250 +46,54 @@
         </nav>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-hero">
-        <div class="container">
-            <h1 class="page-title fade-in" data-i18n="services.page_title">Nuestros Servicios</h1>
-            <p class="page-subtitle" data-i18n="services.page_subtitle">Tratamientos profesionales diseñados para tu
-                bienestar</p>
+    <main class="services-overview">
+      <div class="container">
+        <h1 class="services-title" data-i18n="services.page_title">Servicios de masaje</h1>
+        <div class="service-summary-grid">
+        <article class="service-summary">
+          <img src="img/fotos-eclosion/masaje-espalda.jpg" alt="Ariane durante un masaje de espalda" data-i18n-attr="services.wellness_alt" data-i18n-attr-name="alt" width="1060" height="1484" loading="eager">
+          <div class="service-summary-content">
+            <h2 data-i18n="services.wellness_title">Masajes de bienestar</h2>
+            <p data-i18n="services.wellness_summary">Masaje clásico y masaje de espalda y cuello.</p>
+            <p class="service-summary-price" data-i18n="services.wellness_prices">50–75 min · 70–90 CHF</p>
+            <a class="service-summary-link" href="masajes-bienestar.html"><span data-i18n="services.wellness_link">Ver masajes de bienestar</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="service-summary">
+          <img src="img/fotos-eclosion/deportivo-restaurado.png" alt="Ariane trabaja la pierna durante una sesión" data-i18n-attr="services.sport_alt" data-i18n-attr-name="alt" width="1060" height="1484" loading="eager">
+          <div class="service-summary-content">
+            <h2 data-i18n="services.sport_title">Masaje deportivo</h2>
+            <p data-i18n="services.sport_summary">Trabajo en las zonas más solicitadas durante la actividad física.</p>
+            <p class="service-summary-price" data-i18n="services.sport_price">45 min · 60 CHF</p>
+            <a class="service-summary-link" href="masaje-deportivo.html"><span data-i18n="services.sport_link">Ver masaje deportivo</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="service-summary">
+          <img src="img/fotos-eclosion/abdominal-manos.jpg?v=12" alt="Detalle de un masaje abdominal" data-i18n-attr="services.abdomen_alt" data-i18n-attr-name="alt" width="1600" height="2400" loading="lazy">
+          <div class="service-summary-content">
+            <h2 data-i18n="services.abdomen_0">Masaje abdominal y masaje del útero</h2>
+            <p data-i18n="services.abdominal_intro">Liberar las tensiones del vientre y recuperar una respiración más libre.</p>
+<p data-i18n="services.uterino_intro">Un momento de escucha para las etapas en que su cuerpo cambia.</p>
+
+            <a class="service-summary-link" href="masaje-abdominal.html"><span data-i18n="services.abdomen_link">Ver masaje abdominal y uterino</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="service-summary">
+          <img src="img/fotos-eclosion/masaje-prenatal.jpg" alt="Embarazo con tejidos en tonos cálidos" data-i18n-attr="services.prenatal_alt" data-i18n-attr-name="alt" loading="lazy">
+          <div class="service-summary-content">
+            <h2 data-i18n="services.perinatal_title">Masajes pre y postnatales</h2>
+            <p data-i18n="services.prenatal_intro">Una pausa para usted durante el embarazo.</p>
+<p data-i18n="services.posnatal_intro">Después del nacimiento, un momento para cuidarse.</p>
+            <p class="service-summary-price">75 min · 110 CHF</p>
+            <a class="service-summary-link" href="masajes-pre-postnatales.html"><span data-i18n="services.perinatal_link">Ver masajes pre y postnatales</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
         </div>
-    </section>
-
-    <!-- Servicios -->
-    <section class="servicios section">
-        <div class="container">
-            <h2 class="section-title" data-i18n="services.servicios_title">Tipos de Masaje</h2>
-            <p class="section-subtitle" data-i18n="services.servicios_subtitle">Cada masaje es una experiencia única
-                diseñada para tus sentidos</p>
-
-            <div class="servicios-list-alternado">
-                <!-- Masaje Relajante: Texto izquierda, Imagen derecha -->
-                <div class="servicio-item fade-in">
-                    <div class="servicio-content">
-                        <h3 data-i18n="home.masaje_clasico">Masaje Clásico</h3>
-                        <div class="servicio-duration">75 min / 90 CHF</div>
-                        <p class="servicio-intro" data-i18n="home.masaje_clasico_desc">Desconéctate del estrés y
-                            relájate en un ambiente tranquilo</p>
-                        <div class="servicio-description">
-                            <p data-i18n="services.masaje_clasico_exp1">El masaje clásico – o sueco – alivia
-                                principalmente las tensiones
-                                musculares, mejora la circulación sanguínea y se aplica en la prevención de
-                                trastornos del aparato locomotor. También permite reforzar el sistema
-                                inmunológico, eliminar toxinas y estimular la digestión.</p>
-                            <p data-i18n="services.masaje_clasico_exp2">Este masaje es ampliamente reconocido por sus
-                                beneficios terapéuticos y relajantes. Te relajará de la cabeza a los pies.</p>
-                            <ul class="servicio-beneficios">
-                                <li data-i18n="services.masaje_relajante_ben1">Reduce el estrés y la ansiedad</li>
-                                <li data-i18n="services.masaje_relajante_ben2">Mejora la calidad del sueño</li>
-                                <li data-i18n="services.masaje_relajante_ben3">Estimula la circulación sanguínea</li>
-                                <li data-i18n="services.masaje_relajante_ben4">Proporciona bienestar general</li>
-                            </ul>
-                        </div>
-                        <a href="reservas.html" class="btn btn-primary" data-i18n="services.reservar">Reservar</a>
-                    </div>
-                    <div class="servicio-image">
-                        <img src="img/masaje.espalda.jpeg" alt="Masaje Relajante" loading="lazy">
-                    </div>
-                </div>
-
-                <!-- Masaje Deportivo: Texto derecha, Imagen izquierda -->
-                <div class="servicio-item servicio-item-reverse fade-in">
-                    <div class="servicio-content">
-                        <h3 data-i18n="home.masaje_deportivo">Masaje Deportivo</h3>
-                        <div class="servicio-duration">45 min / 60 CHF</div>
-                        <p class="servicio-intro" data-i18n="home.masaje_deportivo_desc">Recuperación y prevención de
-                            lesiones con técnicas especializadas</p>
-                        <div class="servicio-description">
-                            <p data-i18n="services.masaje_deportivo_exp1">Este masaje se centra en las áreas del
-                                cuerpo más solicitadas durante la actividad física. Ayuda a reducir las tensiones
-                                musculares, mejora la circulación sanguínea y favorece una recuperación más
-                                rápida después del esfuerzo.</p>
-                            <p data-i18n="services.masaje_deportivo_exp2">El masaje preparatorio para un esfuerzo dura
-                                15 minutos, las manipulaciones son rápidas
-                                para estimular los tejidos musculares.</p>
-                            <p data-i18n="services.masaje_deportivo_exp3">El masaje de recuperación varía entre 45 y
-                                60 minutos según las necesidades del/de la
-                                deportista.
-                            <ul class="servicio-beneficios">
-                                <li data-i18n="services.masaje_deportivo_ben1">Mejora el rendimiento deportivo</li>
-                                <li data-i18n="services.masaje_deportivo_ben2">Previene lesiones musculares</li>
-                                <li data-i18n="services.masaje_deportivo_ben3">Acelera la recuperación
-                                    post-entrenamiento</li>
-                                <li data-i18n="services.masaje_deportivo_ben4">Aumenta la flexibilidad y rango de
-                                    movimiento</li>
-                            </ul>
-                        </div>
-                        <a href="reservas.html" class="btn btn-primary" data-i18n="services.reservar">Reservar</a>
-                    </div>
-                    <div class="servicio-image">
-                        <img src="img/masaje.piernas.jpeg" alt="Masaje Deportivo" loading="lazy">
-                    </div>
-                </div>
-                <!-- Masaje Terapéutico: Texto izquierda, Imagen derecha -->
-                <div class="servicio-item fade-in">
-                    <div class="servicio-content">
-                        <h3 data-i18n="home.masaje_espalda">Masaje Espalda y Cuello</h3>
-                        <div class="servicio-duration">50 min / 70 CHF</div>
-                        <p class="servicio-intro" data-i18n="home.masaje_espalda_desc">La espalda y Cuello son zonas donde se acumula mucha tensión debido al estrés diario y malas posturas.</p>
-                        <div class="servicio-description">
-                            <p data-i18n="services.masaje_espalda_exp1">El masaje de espalda y cuello alivia las
-                                tensiones musculares y articulares que
-                                pueden aparecer en situaciones de estrés, malas posturas o tras
-                                una actividad deportiva.</p>
-                            <p data-i18n="services.masaje_espalda_exp2">Durante este masaje, nos enfocamos en
-                                trabajar la espalda, los hombros, el cuello y la
-                                cabeza. Según tus necesidades, se pueden aplicar puntos gatillo y el despegue de la
-                                escápula.</p>
-                            </li>
-                            <ul class="servicio-beneficios">
-                                <li data-i18n="services.masaje_espalda_ben1">Alivio de tensiones musculares</li>
-                                <li data-i18n="services.masaje_espalda_ben2">Mejora de la postura corporal</li>
-                                <li data-i18n="services.masaje_espalda_ben3">Reducción del dolor cervical y dorsal</li>
-                            </ul>
-                        </div>
-                        <a href="reservas.html" class="btn btn-primary" data-i18n="services.reservar">Reservar</a>
-                    </div>
-                    <div class="servicio-image">
-                        <img src="img/masaje.cuello.jpeg" alt="Masaje Terapéutico" loading="lazy">
-                    </div>
-                </div>
-
-                <!-- Masaje Terapéutico: texto derecha, Imagen izquierda -->
-                <div class="servicio-item servicio-item-reverse fade-in">
-                    <div class="servicio-content">
-                        <h3 data-i18n="home.masaje_combo">Combinación de Masajes</h3>
-                        <div class="servicio-duration">90 min / 110 CHF</div>
-                        <p class="servicio-intro" data-i18n="home.masaje_combo_desc">Alivio del dolor y tensión muscular
-                            profunda</p>
-                        <div class="servicio-description">
-                            <p data-i18n="services.masaje_combo_exp1">Te propongo diferentes variantes y
-                                combinaciones para cada día. Cada sesión se adapta a tus necesidades individuales.</p>
-                            <li data-i18n="services.masaje_combo_ben1"><strong>Masaje Clasico</strong></li>
-                            <ul class="servicio-beneficios">
-                                <li data-i18n="services.masaje_clasico1">Espalda-Nuca</li>
-                                <li data-i18n="services.masaje_clasico2">Piernas-gluteos</li>
-                                <li data-i18n="services.masaje_clasico3">Completo, incluye pies, manos, cuero cabelludo
-                                </li>
-                            </ul>
-                            <li data-i18n="services.masaje_combo_ben2"><strong>Deportivo</strong></li>
-                            <ul class="servicio-beneficios">
-                                <li data-i18n="services.masaje_deportivo1">Espalda-Nuca</li>
-                                <li data-i18n="services.masaje_deportivo2">Piernas-gluteos</li>
-                                <li data-i18n="services.masaje_deportivo3">Completo</li>
-                            </ul>
-                        </div>
-                        <a href="reservas.html" class="btn btn-primary" data-i18n="services.reservar">Reservar</a>
-                    </div>
-                    <div class="servicio-image">
-                        <img src="img/masaje.combo.jpeg" alt="Masaje Terapéutico" loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Aceites de Alta Calidad -->
-    <section class="aceites-section section section-alt">
-        <div class="container">
-            <h2 class="section-title" data-i18n="services.aceites_title">Aceites de Alta Calidad</h2>
-            <p class="section-subtitle" data-i18n="services.aceites_intro">Utilizamos únicamente aceites naturales y
-                esenciales de primera calidad, cuidadosamente seleccionados por sus propiedades terapéuticas y
-                relajantes.</p>
-
-            <div class="aceites-list-alternado">
-                <!-- Aceite 1: Texto izquierda, Imagen derecha -->
-                <div class="aceite-item fade-in">
-                    <div class="aceite-content">
-                        <h3 data-i18n="home.aceite_arnica">Aceite de Árnica</h3>
-                        <p class="aceite-desc" data-i18n="home.aceite_arnica_desc">Propiedades antiinflamatorias y
-                            descontracturantes</p>
-                        <ul class="aceite-list">
-                            <li data-i18n="home.aceite_bueno_item1"></li>
-                            <li data-i18n="home.aceite_bueno_item2"></li>
-                            <li data-i18n="home.aceite_bueno_item3"></li>
-                        </ul>
-                    </div>
-                    <div class="aceite-image">
-                        <img src="img/arnica1.png" alt="Aceite de Árnica" loading="lazy">
-                    </div>
-                </div>
-
-                <!-- Aceite 2: Texto derecha, Imagen izquierda -->
-                <div class="aceite-item aceite-item-reverse fade-in">
-                    <div class="aceite-content">
-                        <h3 data-i18n="home.aceite_bueno_para">Aceite de Cítricos</h3>
-                        <p class="aceite-desc">Energizante y revitalizante para cuerpo y mente</p>
-                        <ul class="aceite-list">
-                            <li data-i18n="home.aceite_citrico_item1"></li>
-                            <li data-i18n="home.aceite_citrico_item2"></li>
-                            <li data-i18n="home.aceite_citrico_item3"></li>
-                        </ul>
-                    </div>
-                    <div class="aceite-image">
-                        <img src="img/citrico.png" alt="Aceite de Cítricos" loading="lazy">
-                    </div>
-                </div>
-
-                <!-- Aceite 3: Texto izquierda, Imagen derecha -->
-                <div class="aceite-item fade-in">
-                    <div class="aceite-content">
-                        <h3 data-i18n="home.aceite_lavanda">Aceite de Lavanda</h3>
-                        <p class="aceite-desc" data-i18n="home.aceite_lavanda_desc">Relajación profunda y aroma
-                            terapéutico</p>
-                        <ul class="aceite-list">
-                            <li data-i18n="services.aceite_lavanda_item1">Propiedades calmantes y relajantes</li>
-                            <li data-i18n="services.aceite_lavanda_item2">Reduce la ansiedad y el insomnio</li>
-                            <li data-i18n="services.aceite_lavanda_item3">Ideal para masajes de bienestar integral</li>
-                        </ul>
-                    </div>
-                    <div class="aceite-image">
-                        <img src="img/lavanda.png" alt="Aceite de Lavanda" loading="lazy">
-                    </div>
-                </div>
-
-                <!-- Aceite 4: Texto derecha, Imagen izquierda -->
-                <div class="aceite-item aceite-item-reverse fade-in">
-                    <div class="aceite-content">
-                        <h3 data-i18n="home.aceite_eucalipto">Aceite de Eucalipto</h3>
-                        <p class="aceite-desc" data-i18n="home.aceite_eucalipto_desc">Revitalizante y refrescante para
-                            el cuerpo</p>
-                        <ul class="aceite-list">
-                            <li data-i18n="services.aceite_eucalipto_item1">Estimula la circulación sanguínea</li>
-                            <li data-i18n="services.aceite_eucalipto_item2">Mejora la respiración y despeja las vías
-                            </li>
-                            <li data-i18n="services.aceite_eucalipto_item3">Energizante y refrescante</li>
-                        </ul>
-                    </div>
-                    <div class="aceite-image">
-                        <img src="img/eucalipto.jpeg" alt="Aceite de Eucalipto" loading="lazy">
-                    </div>
-                </div>
-            </div>
-            <!-- Advertencias -->
-            <div class="aceites-advertencias">
-                <h3 data-i18n="home.aceite_importante">Información Importante</h3>
-                <ul class="advertencias-list">
-                    <li data-i18n="home.aceite_importante_item1">No aplicar sobre heridas abiertas ni mucosas.</li>
-                    <li data-i18n="home.aceite_importante_item2">Ideal como cuidado después de la depilación.</li>
-                    <li data-i18n="home.aceite_importante_item3">Evitar usar antes de exponerse al sol.</li>
-                    <li data-i18n="home.aceite_importante_item4">Si tiene enfermedad crónica, se recomienda el consejo
-                        de un médico</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta-section section">
-        <div class="container">
-            <h2 data-i18n="services.cta_title">¿Listo para tu próximo masaje?</h2>
-            <p data-i18n="services.cta_subtitle">Elige el tratamiento perfecto para ti</p>
-            <a href="reservas.html" class="btn btn-primary btn-large" data-i18n="services.cta_btn">Reservar Ahora</a>
-        </div>
-    </section>
+      </div>
+    </main>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer services-footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
@@ -301,7 +105,7 @@
                     <h4 data-i18n="footer.quick_links">Enlaces Rápidos</h4>
                     <ul class="footer-links">
                         <li><a href="index.html" data-i18n="nav.inicio">Inicio</a></li>
-                        <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Quiénes somos</a></li>
+                        <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Sobre mí</a></li>
                         <li><a href="services.html" data-i18n="nav.servicios">Servicios</a></li>
                         <li><a href="galeria.html" data-i18n="nav.galeria">Galería</a></li>
                         <li><a href="reservas.html" data-i18n="nav.reservas">Reservas</a></li>
@@ -333,18 +137,18 @@
                 <p><span id="footerYear"></span> <span data-i18n="footer.copyright_text">Éclosion des sens -
                         eclosiondessens.ch. Todos los derechos reservados.</span> | <a
                         href="politique-confidentialite.html"
-                        style="color: var(--color-beige); text-decoration: underline;">Politique de confidentialité</a> | <a
+                        data-i18n="footer.legal_privacy">Politique de confidentialité</a> | <a
                         href="politique-cookies.html"
-                        style="color: var(--color-beige); text-decoration: underline;">Politique de cookies</a> | <a
+                        data-i18n="footer.legal_cookies">Politique de cookies</a> | <a
                         href="mentions-legales.html"
-                        style="color: var(--color-beige); text-decoration: underline;">Mentions légales</a>
+                        data-i18n="footer.legal_notice">Mentions légales</a>
                 </p>
             </div>
         </div>
     </footer>
 
-    <script src="/js/language-manager.js"></script>
-    <script src="/js/script.js"></script>
+    <script src="js/language-manager.js?v=14"></script>
+    <script src="js/script.js?v=4"></script>
 </body>
 
 </html>

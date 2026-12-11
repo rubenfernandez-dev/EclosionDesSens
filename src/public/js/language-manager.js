@@ -2,28 +2,33 @@
 class LanguageManager {
   constructor() {
     this.translations = {};
-    this.currentLanguage = this.getStoredLanguage() || 'fr';
     this.supportedLanguages = ['es', 'fr', 'de'];
+    const requested = new URLSearchParams(location.search).get('lang');
+    const stored = this.getStoredLanguage();
+    this.currentLanguage = [requested, stored].find(lang => this.supportedLanguages.includes(lang)) || 'fr';
     this.init();
   }
 
   getStoredLanguage() {
-    return localStorage.getItem('selectedLanguage');
+    try {
+      return localStorage.getItem('selectedLanguage');
+    } catch {
+      return null;
+    }
   }
 
   setStoredLanguage(lang) {
-    localStorage.setItem('selectedLanguage', lang);
+    try {
+      localStorage.setItem('selectedLanguage', lang);
+    } catch {
+      // El parámetro de idioma sigue disponible si el navegador bloquea el almacenamiento.
+    }
   }
 
   async init() {
     try {
-      let response = await fetch('/js/translations.json');
-
-      // Fallback en caso de rutas relativas (p.ej. servidor estático en subcarpeta)
-      if (!response.ok) {
-        response = await fetch('./js/translations.json');
-      }
-
+      const response = await fetch('/js/translations.json');
+      if (!response.ok) throw new Error('No se han podido cargar las traducciones');
       this.translations = await response.json();
       this.applyLanguage(this.currentLanguage);
       this.setupLanguageSelector();
@@ -157,6 +162,17 @@ class LanguageManager {
         element.innerHTML = translation;
       }
     });
+
+    if (location.protocol === 'file:') {
+      // Storage may be isolated per file. Carry the selection across preview pages.
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!/^(?:\.\/)?[\w-]+\.html(?:[?#]|$)/i.test(href)) return;
+        const url = new URL(href, location.href);
+        url.searchParams.set('lang', lang);
+        link.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+      });
+    }
   }
 
   get(key) {

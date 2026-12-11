@@ -345,6 +345,12 @@ function crearCalendarioReservas(fechaInput) {
 }
 
 if (reservaForm) {
+  const massageSelect = document.getElementById('tipo_masaje');
+  const requestedMassage = new URLSearchParams(location.search).get('masaje');
+  if (requestedMassage && [...massageSelect.options].some((option) => option.value === requestedMassage)) {
+    massageSelect.value = requestedMassage;
+  }
+
   reservaForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -654,23 +660,6 @@ if (footerYearEl) {
 // ========================================
 // FAQ ACCORDION
 // ========================================
-function toggleFaq(button) {
-  const answer = button.nextElementSibling;
-  const isActive = button.classList.contains('active');
-  
-  // Cerrar todos los otros FAQs
-  document.querySelectorAll('.faq-question').forEach(q => {
-    if (q !== button) {
-      q.classList.remove('active');
-      q.nextElementSibling.classList.remove('active');
-    }
-  });
-  
-  // Toggle el actual
-  button.classList.toggle('active');
-  answer.classList.toggle('active');
-}
-
 // ========================================
 // BOTÓN WHATSAPP FIJO
 // ========================================

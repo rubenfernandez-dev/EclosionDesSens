@@ -13,10 +13,10 @@
     <meta property="og:description" content="Sistema simple de reserva online para tus masajes profesionales. Elige la fecha, hora y tipo de masaje.">
     <meta property="og:url" content="https://eclosiondessens.ch/reservas.html">
     <meta property="og:image" content="https://eclosiondessens.ch/img/logo.blanco.jpg">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="stylesheet" href="/vendor/flatpickr/flatpickr.min.css?v=4.6.13">
-    <link rel="stylesheet" href="/css/styles.css?v=20260927-1">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="stylesheet" href="vendor/flatpickr/flatpickr.min.css?v=4.6.13">
+    <link rel="stylesheet" href="css/styles.css?v=15">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@
                 </button>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="index.html" data-i18n="nav.inicio">Inicio</a></li>
-                    <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Quiénes somos</a></li>
+                    <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Sobre mí</a></li>
                     <li><a href="services.html" data-i18n="nav.servicios">Servicios</a></li>
                     <li><a href="galeria.html" data-i18n="nav.galeria">Galería</a></li>
                     <li><a href="reservas.html" class="active" data-i18n="nav.reservas">Reservas</a></li>
@@ -50,8 +50,8 @@
     <!-- Hero Section -->
     <section class="page-hero">
         <div class="container">
-            <h1 class="page-title fade-in" data-i18n="reservas.page_title">Reserva tu Cita</h1>
-            <p class="page-subtitle fade-in" data-i18n="reservas.page_subtitle">Tu momento de relajación está a un paso
+            <h1 class="page-title" data-i18n="reservas.page_title">Reserva tu Cita</h1>
+            <p class="page-subtitle" data-i18n="reservas.page_subtitle">Tu momento de relajación está a un paso
             </p>
         </div>
     </section>
@@ -59,7 +59,7 @@
     <!-- Formulario de Reservas -->
     <section class="reservas-section section">
         <div class="container">
-            <div class="form-container fade-in">
+            <div class="form-container">
                 <div class="form-intro">
                     <h2 data-i18n="reservas.agenda_title">Agenda tu Masaje</h2>
                     <p data-i18n="reservas.formulario_descripcion">Completa el formulario y te confirmaremos tu reserva
@@ -90,6 +90,22 @@
                             data-i18n-placeholder="reservas.email_placeholder">
                     </div>
 
+                    <div class="form-group">
+                        <label for="tipo_masaje" data-i18n="reservas.online_label">Masajes con reserva en línea</label>
+                        <select id="tipo_masaje" name="tipo_masaje" required>
+                            <option value="" data-i18n="reservas.selecciona_masaje">Selecciona un tipo de masaje</option>
+                            <optgroup label="Masajes de bienestar" data-i18n-attr="services.wellness_title" data-i18n-attr-name="label">
+                                <option value="Masaje Clásico Completo (75 min)" data-i18n="reservas.masaje_clasico">Masaje Clásico · 75 min · 90 CHF</option>
+                                <option value="Masaje Clásico Espalda Nuca (50 min)" data-i18n="reservas.masaje_espalda-nuca">Masaje de Espalda y Cuello · 50 min · 70 CHF</option>
+                                <option value="Masaje Combinado (90 min)" data-i18n="reservas.masaje_combinado">Combinación de Masajes · 90 min · 110 CHF</option>
+                            </optgroup>
+                            <optgroup label="Masaje deportivo" data-i18n-attr="services.sport_title" data-i18n-attr-name="label">
+                                <option value="Masaje Deportivo  (45 min)" data-i18n="reservas.masaje_deportivo">Masaje deportivo · 45 min · 60 CHF</option>
+                            </optgroup>
+                        </select>
+                        <p class="booking-consult-short"><a href="#masajes-consulta" data-i18n="reservas.consult_title">Otros masajes, previa consulta</a></p>
+                    </div>
+
                     <div class="form-row">
                         <div class="form-group">
                             <label for="fecha_reserva" data-i18n="reservas.fecha_label">Fecha de la reserva *</label>
@@ -105,16 +121,6 @@
                         </div>
                     </div>
 
-                    <div class="form-group">
-                        <label for="tipo_masaje" data-i18n="reservas.tipo_label">Tipo de masaje *</label>
-                        <select id="tipo_masaje" name="tipo_masaje" required>
-                            <option value="" data-i18n="reservas.selecciona_masaje">Selecciona un tipo de masaje</option>
-                            <option value="Masaje Clásico Completo (75 min)" data-i18n="reservas.masaje_clasico">Masaje Clásico  (75 min) 90 CHF</option>
-                            <option value="Masaje Clásico Espalda Nuca (50 min)" data-i18n="reservas.masaje_espalda-nuca">Masaje Espalda Nuca (50 min) 70 CHF</option>
-                            <option value="Masaje Deportivo  (45 min)" data-i18n="reservas.masaje_deportivo">Masaje Deportivo (45 min) 60 CHF</option>
-                            <option value="Masaje Combinado (90 min)" data-i18n="reservas.masaje_combinado">Combinación de Masajes (90 min) 110 CHF</option>
-                        </select>
-                    </div>
 
                     <div class="form-group">
                         <label for="mensaje" data-i18n="reservas.notas_label">Mensaje adicional (opcional)</label>
@@ -131,6 +137,7 @@
                         </label>
                     </div>
 
+                    <p class="form-location"><strong data-i18n="home.short_location">Espace Famaïa, St-Blaise</strong> · <a href="contacto.html#como-llegar" data-i18n="home.directions">Cómo llegar</a></p>
                     <div class="form-actions">
                         <button type="submit" class="btn btn-primary" id="submitBtn" data-i18n="reservas.reservar_btn">
                             Enviar Reserva
@@ -142,7 +149,18 @@
             </div>
 
             <!-- Información adicional -->
-            <div class="reservas-info fade-in">
+            <div class="reservas-info">
+
+                <aside class="info-card booking-consult" id="masajes-consulta" aria-labelledby="booking-consult-title">
+                    <h3 id="booking-consult-title" data-i18n="reservas.consult_title">Otros masajes, previa consulta</h3>
+                    <p data-i18n="reservas.consult_help">Consulta con Ariane la disponibilidad, la duración y la tarifa de estas sesiones.</p>
+                    <ul class="booking-consult-links">
+                        <li><a href="masaje-abdominal.html" data-i18n="reservas.consult_abdomen">Masaje abdominal y uterino</a></li>
+                        <li><a href="masajes-pre-postnatales.html" data-i18n="services.perinatal_title">Masajes pre y postnatales</a></li>
+                    </ul>
+                    <a class="btn btn-secondary" href="contacto.html#contactoForm" data-i18n="reservas.consult_contact">Consultar con Ariane</a>
+                </aside>
+
                 <div class="info-card">
                     <h3 data-i18n="reservas.disponibilidad_title">📅 Disponibilidad</h3>
                     <p data-i18n="reservas.disponibilidad_texto1">Atención con cita previa, según disponibilidad.</p>
@@ -181,7 +199,7 @@
                     <h4 data-i18n="footer.quick_links">Enlaces Rápidos</h4>
                     <ul class="footer-links">
                         <li><a href="index.html" data-i18n="nav.inicio">Inicio</a></li>
-                        <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Quiénes somos</a></li>
+                        <li><a href="quienes-somos.html" data-i18n="nav.quienes-somos">Sobre mí</a></li>
                         <li><a href="services.html" data-i18n="nav.servicios">Servicios</a></li>
                         <li><a href="galeria.html" data-i18n="nav.galeria">Galería</a></li>
                         <li><a href="reservas.html" data-i18n="nav.reservas">Reservas</a></li>
@@ -208,17 +226,17 @@
             </div>
 
             <div class="footer-bottom">
-                <p><span id="footerYear"></span> <span data-i18n="footer.copyright_text">Éclosion des sens - eclosiondessens.ch. Todos los derechos reservados.</span> | <a href="politique-confidentialite.html" style="color: var(--color-beige); text-decoration: underline;">Politique de confidentialité</a> | <a href="politique-cookies.html" style="color: var(--color-beige); text-decoration: underline;">Politique de cookies</a> | <a href="mentions-legales.html" style="color: var(--color-beige); text-decoration: underline;">Mentions légales</a></p>
+                <p><span id="footerYear"></span> <span data-i18n="footer.copyright_text">Éclosion des sens - eclosiondessens.ch. Todos los derechos reservados.</span> | <a href="politique-confidentialite.html" style="color: var(--color-beige); text-decoration: underline;" data-i18n="footer.legal_privacy">Politique de confidentialité</a> | <a href="politique-cookies.html" style="color: var(--color-beige); text-decoration: underline;" data-i18n="footer.legal_cookies">Politique de cookies</a> | <a href="mentions-legales.html" style="color: var(--color-beige); text-decoration: underline;" data-i18n="footer.legal_notice">Mentions légales</a></p>
             </div>
         </div>
     </footer>
 
-    <script src="/js/language-manager.js"></script>
-    <script src="/vendor/flatpickr/flatpickr.min.js?v=4.6.13"></script>
-    <script src="/vendor/flatpickr/l10n/es.js?v=4.6.13"></script>
-    <script src="/vendor/flatpickr/l10n/fr.js?v=4.6.13"></script>
-    <script src="/vendor/flatpickr/l10n/de.js?v=4.6.13"></script>
-    <script src="/js/script.js?v=20260927-1"></script>
+    <script src="js/language-manager.js?v=15"></script>
+    <script src="vendor/flatpickr/flatpickr.min.js?v=4.6.13"></script>
+    <script src="vendor/flatpickr/l10n/es.js?v=4.6.13"></script>
+    <script src="vendor/flatpickr/l10n/fr.js?v=4.6.13"></script>
+    <script src="vendor/flatpickr/l10n/de.js?v=4.6.13"></script>
+    <script src="js/script.js?v=4"></script>
 </body>
 
 </html>
