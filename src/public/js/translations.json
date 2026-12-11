@@ -95,7 +95,18 @@
       "testimonios_subtitle": "Experiencias reales de personas que han disfrutado nuestros servicios",
       "reviews": {
         "ver_mas": "Ver más reseñas",
-        "global_label": "Valoración global"
+        "global_label": "Valoración global",
+        "write": "Escribir una reseña",
+        "author": "Nombre público o iniciales",
+        "rating": "Puntuación sobre 5",
+        "comment": "Tu experiencia",
+        "privacy": "Evita incluir datos médicos o de contacto.",
+        "consent": "Autorizo a publicar mi nombre indicado y mi opinión tras la revisión.",
+        "submit": "Enviar opinión",
+        "sent": "Tu opinión se ha enviado para revisión.",
+        "error": "No se ha podido completar la operación. Inténtalo de nuevo.",
+        "limited": "Has enviado varias opiniones. Inténtalo más tarde.",
+        "preview": "El envío está disponible en la web conectada al servidor."
       },
       "testimonio_pais_alemania": "Alemania",
       "testimonio_pais_francia": "Francia",
@@ -440,7 +451,18 @@
       "testimonios_subtitle": "Expériences réelles de personnes qui ont apprécié nos services",
       "reviews": {
         "ver_mas": "Voir plus d'avis",
-        "global_label": "Note globale"
+        "global_label": "Note globale",
+        "write": "Écrire un avis",
+        "author": "Nom à afficher ou initiales",
+        "rating": "Note sur 5",
+        "comment": "Votre expérience",
+        "privacy": "Évitez de fournir des informations médicales ou des coordonnées.",
+        "consent": "J’autorise la publication du nom indiqué et de mon avis après modération.",
+        "submit": "Envoyer mon avis",
+        "sent": "Votre avis a été envoyé pour modération.",
+        "error": "Une erreur est survenue. Veuillez réessayer.",
+        "limited": "Vous avez envoyé plusieurs avis. Réessayez plus tard.",
+        "preview": "L’envoi est disponible sur le site connecté au serveur."
       },
       "testimonio_pais_alemania": "Allemagne",
       "testimonio_pais_francia": "France",
@@ -787,7 +809,18 @@
       "testimonios_subtitle": "Echte Erfahrungen von Menschen, die unsere Dienste genossen haben",
       "reviews": {
         "ver_mas": "Mehr Bewertungen anzeigen",
-        "global_label": "Gesamtbewertung"
+        "global_label": "Gesamtbewertung",
+        "write": "Bewertung schreiben",
+        "author": "Anzeigename oder Initialen",
+        "rating": "Bewertung von 1 bis 5",
+        "comment": "Ihre Erfahrung",
+        "privacy": "Bitte geben Sie keine Gesundheits- oder Kontaktdaten an.",
+        "consent": "Ich erlaube die Veröffentlichung des angegebenen Namens und meiner Bewertung nach Prüfung.",
+        "submit": "Bewertung senden",
+        "sent": "Ihre Bewertung wurde zur Prüfung eingereicht.",
+        "error": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+        "limited": "Sie haben mehrere Bewertungen gesendet. Versuchen Sie es später erneut.",
+        "preview": "Das Senden ist auf der Website mit Serververbindung möglich."
       },
       "testimonio_pais_alemania": "Deutschland",
       "testimonio_pais_francia": "Frankreich",

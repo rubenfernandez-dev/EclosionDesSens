@@ -1224,3 +1224,62 @@ tr.saving {
     padding: 0.35rem;
   }
 }
+
+#moderacion-resenas .review-filter {
+  max-width: 14rem;
+}
+
+#adminReviewNotice {
+  margin-block: var(--spacing-xs);
+  color: var(--text-secondary);
+}
+
+#adminReviewList {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.moderation-card {
+  padding: var(--spacing-sm);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.moderation-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.moderation-card p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.moderation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-top: var(--spacing-xs);
+}
+
+#adminReviewMore {
+  margin-top: var(--spacing-sm);
+}
+
+#adminReviewMore[hidden] {
+  display: none;
+}
+
+.review-import {
+  margin-top: var(--spacing-md);
+}
+
+.review-import summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.review-import .form-grid {
+  margin-top: var(--spacing-sm);
+}

@@ -2525,3 +2525,26 @@ select:focus {
     transition-duration: 0.01ms !important;
   }
 }
+
+.review-submission {
+  max-width: 36rem;
+  margin: 1.5rem auto 0;
+}
+
+.review-submission summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.review-submission form {
+  margin-top: 1rem;
+}
+
+.review-submission form button {
+  display: block;
+  margin-top: 1rem;
+}
+
+#loadMoreReviews[hidden] {
+  display: none;
+}

@@ -176,6 +176,8 @@ router.use((req, res, next) => {
   return requireCsrf(req, res, next);
 });
 
+router.use('/resenas', requireAdmin, require('./resenas').adminRouter);
+
 // ========================================
 // LOGOUT
 // ========================================

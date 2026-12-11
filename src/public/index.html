@@ -136,28 +136,41 @@
     <!-- Reseñas / Testimonios -->
     <section id="reviews" class="reviews section">
         <div class="container">
-            <div class="reviews-header">
-                <h2 class="section-title" data-i18n="home.testimonios_title">Avis de nuestros clientes</h2>
-                <p class="section-subtitle" data-i18n="home.testimonios_subtitle">Experiencias reales de personas que han disfrutado nuestros servicios</p>
-                <div class="reviews-summary">
-                    <div class="reviews-average" aria-label="Global rating">
-                        <span class="reviews-label" data-i18n="home.reviews.global_label">Valoración global</span>
-                        <span id="reviewsAverage">0.0</span>
-                        <span class="reviews-stars-inline">★</span>
-                        <span id="reviewsCount">(0)</span>
-                    </div>
-                </div>
-            </div>
-
+            <h2 class="section-title" data-i18n="home.testimonios_title">Opiniones de clientes</h2>
             <div id="reviewsGrid" class="reviews-grid"></div>
-
             <div class="reviews-actions">
-                <button id="loadMoreReviews" type="button" data-i18n="home.reviews.ver_mas">Voir plus…</button>
+                <button id="loadMoreReviews" type="button" hidden data-i18n="home.reviews.ver_mas">Ver más</button>
+                <p id="reviewsLoadError" hidden role="status" data-i18n="home.reviews.error">No se ha podido completar la operación. Inténtalo de nuevo.</p>
             </div>
-
-            <div class="section-cta-container">
-                <a href="/reservas.html" class="cta-section" data-i18n="home.cta_reservar">Prendre rendez-vous</a>
-            </div>
+            <details class="review-submission">
+                <summary data-i18n="home.reviews.write">Escribir una reseña</summary>
+                <form id="reviewForm" class="form">
+                    <div class="form-group">
+                        <label for="reviewAuthor" data-i18n="home.reviews.author">Nombre público o iniciales</label>
+                        <input id="reviewAuthor" name="autor" type="text" maxlength="60" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewRating" data-i18n="home.reviews.rating">Puntuación sobre 5</label>
+                        <select id="reviewRating" name="estrellas" required>
+                            <option value="">—</option>
+                            <option value="5">5 / 5</option><option value="4">4 / 5</option>
+                            <option value="3">3 / 5</option><option value="2">2 / 5</option>
+                            <option value="1">1 / 5</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewText" data-i18n="home.reviews.comment">Tu experiencia</label>
+                        <textarea id="reviewText" name="texto" rows="4" maxlength="1500" required aria-describedby="reviewPrivacy"></textarea>
+                        <p id="reviewPrivacy" data-i18n="home.reviews.privacy">Evita incluir datos médicos o de contacto.</p>
+                    </div>
+                    <label>
+                        <input type="checkbox" name="consentimiento" required>
+                        <span data-i18n="home.reviews.consent">Autorizo a publicar mi nombre indicado y mi opinión tras la revisión.</span>
+                    </label>
+                    <button type="submit" class="btn btn-primary" data-i18n="home.reviews.submit">Enviar opinión</button>
+                    <p id="reviewNotice" role="status"></p>
+                </form>
+            </details>
         </div>
     </section>
 
@@ -391,8 +404,8 @@
     </div>
 
     <script src="/js/cookies.js"></script>
-    <script src="/js/language-manager.js"></script>
+    <script src="/js/language-manager.js?v=reviews></script>
     <script src="/js/script.js"></script>
-    <script src="/js/reviews.js"></script>
+    <script src="/js/reviews.js?v=5"></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/admin-dashboard.css">
+  <link rel="stylesheet" href="/css/admin-dashboard.css?v=3">
 </head>
 <body>
   <!-- HEADER -->
@@ -105,6 +105,43 @@
         </div>
       </div>
     </section>
+    <section class="admin-section" id="moderacion-resenas">
+      <div class="section-header">
+        <h2 class="section-title">Reseñas</h2>
+        <p class="section-subtitle">Revisa los comentarios antes de publicarlos en Inicio.</p>
+      </div>
+      <div class="form-group review-filter">
+        <label for="reviewState">Estado</label>
+        <select id="reviewState">
+          <option value="pendiente">Pendientes</option>
+          <option value="aprobada">Publicadas</option>
+          <option value="rechazada">Rechazadas</option>
+        </select>
+      </div>
+      <p id="adminReviewNotice" role="status"></p>
+      <div id="adminReviewList"></div>
+      <button id="adminReviewMore" class="btn-secondary btn-small" type="button" hidden>Ver más</button>
+
+      <details class="review-import">
+        <summary>Añadir un testimonio recibido</summary>
+        <form id="adminReviewForm" class="form-grid">
+          <div class="form-group">
+            <label for="adminReviewAuthor">Nombre público o iniciales</label>
+            <input id="adminReviewAuthor" name="autor" maxlength="60" required>
+          </div>
+          <div class="form-group">
+            <label for="adminReviewRating">Puntuación original (opcional)</label>
+            <input id="adminReviewRating" name="estrellas" type="number" min="1" max="5" step="1">
+          </div>
+          <div class="form-group">
+            <label for="adminReviewText">Testimonio</label>
+            <textarea id="adminReviewText" name="texto" rows="4" maxlength="1500" required></textarea>
+          </div>
+          <label><input type="checkbox" name="consentimiento" required> El cliente autoriza publicar este texto con el nombre indicado.</label>
+          <button class="btn btn-primary" type="submit">Guardar como pendiente</button>
+        </form>
+      </details>
+    </section>
   </main>
 
   <!-- MODAL DE CAMBIO DE CONTRASEÑA -->
@@ -131,6 +168,6 @@
     </div>
   </div>
 
-<script src="/js/admin-dashboard.js?v=2"></script>
+<script src="/js/admin-dashboard.js?v=3"></script>
 </body>
 </html>

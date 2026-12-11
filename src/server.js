@@ -129,6 +129,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const reservasRoutes = require('./routes/reservas');
 const contactoRoutes = require('./routes/contacto');
 const adminRoutes = require('./routes/admin');
+const { publicRouter: reviewRoutes } = require('./routes/resenas');
 
 // ========================================
 // USAR RUTAS API
@@ -136,6 +137,7 @@ const adminRoutes = require('./routes/admin');
 
 app.use('/api/reservas', reservasRoutes);
 app.use('/api/contacto', contactoRoutes);
+app.use('/api/resenas', reviewRoutes);
 app.use('/api/admin', adminRoutes);
 
 // ========================================

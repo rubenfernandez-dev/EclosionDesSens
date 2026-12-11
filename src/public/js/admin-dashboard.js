@@ -740,7 +740,7 @@ function showPasswordMessage(text, type = 'success') {
 // ============================================
 document.addEventListener('DOMContentLoaded', async () => {
   await ensureAuth();
-  await Promise.all([cargarReservas(), cargarDisponibilidad()]);
+  await Promise.all([cargarReservas(), cargarDisponibilidad(), setupReviewModeration()]);
 
   // Header buttons
   const logoutBtn = document.getElementById('logoutBtn');
@@ -818,3 +818,114 @@ function makeColumnsResizable() {
   });
 }
 
+
+function setupReviewModeration() {
+  const state = document.getElementById('reviewState');
+  const list = document.getElementById('adminReviewList');
+  const notice = document.getElementById('adminReviewNotice');
+  const more = document.getElementById('adminReviewMore');
+  const form = document.getElementById('adminReviewForm');
+  const submit = form.querySelector('button[type="submit"]');
+  const labels = { aprobada: 'Publicar', rechazada: 'Rechazar', pendiente: 'Volver a pendientes' };
+  let next = null;
+  let loadVersion = 0;
+
+  function render(review) {
+    const card = document.createElement('article');
+    card.className = 'moderation-card';
+    const heading = document.createElement('h3');
+    heading.textContent = review.autor + (review.estrellas === null ? '' : ' · ' + review.estrellas + '/5');
+    const text = document.createElement('p');
+    text.textContent = review.texto;
+    card.append(heading, text);
+    const actions = document.createElement('div');
+    actions.className = 'moderation-actions';
+
+    for (const [target, label] of Object.entries(labels)) {
+      if (target === review.estado || (target === 'aprobada' && review.estado === 'rechazada')) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = (target === 'aprobada' ? 'btn-primary' : 'btn-secondary') + ' btn-small';
+      button.textContent = review.estado === 'aprobada' && target === 'rechazada' ? 'Ocultar y rechazar' : label;
+      button.addEventListener('click', async () => {
+        const buttons = card.querySelectorAll('button');
+        buttons.forEach(item => { item.disabled = true; });
+        try {
+          const response = await fetchJson('/api/admin/resenas/' + review.id, {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ estado: target, estadoAnterior: review.estado })
+          });
+          if (!response?.success) {
+            await load(true);
+            notice.textContent = response?.message || 'No se pudo actualizar la reseña.';
+            return;
+          }
+          await load(true);
+          notice.textContent = target === 'aprobada' ? 'Reseña publicada.' : 'Estado actualizado.';
+        } catch {
+          notice.textContent = 'No se pudo actualizar la reseña.';
+        } finally {
+          buttons.forEach(item => { item.disabled = false; });
+        }
+      });
+      actions.append(button);
+    }
+    card.append(actions);
+    list.append(card);
+  }
+
+  async function load(reset) {
+    const version = ++loadVersion;
+    if (reset) {
+      list.replaceChildren();
+      next = null;
+    }
+    more.disabled = true;
+    const params = new URLSearchParams({ estado: state.value });
+    if (next !== null) params.set('antes', next);
+    try {
+      const data = await fetchJson('/api/admin/resenas?' + params);
+      if (version !== loadVersion) return;
+      if (!data?.success) throw new Error('reviews');
+      data.reviews.forEach(render);
+      next = data.next;
+      more.hidden = next === null;
+      notice.textContent = list.childElementCount ? '' : 'No hay reseñas en este estado.';
+    } catch {
+      if (version === loadVersion) notice.textContent = 'No se pudieron cargar las reseñas.';
+    } finally {
+      if (version === loadVersion) more.disabled = false;
+    }
+  }
+
+  state.addEventListener('change', () => load(true));
+  more.addEventListener('click', () => load(false));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const fields = new FormData(form);
+    submit.disabled = true;
+    try {
+      const data = await fetchJson('/api/admin/resenas', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          autor: fields.get('autor'),
+          texto: fields.get('texto'),
+          estrellas: fields.get('estrellas') === '' ? null : Number(fields.get('estrellas')),
+          consentimiento: fields.has('consentimiento')
+        })
+      });
+      if (!data?.success) throw new Error('reviews');
+      form.reset();
+      state.value = 'pendiente';
+      await load(true);
+      notice.textContent = 'Testimonio guardado como pendiente.';
+    } catch {
+      notice.textContent = 'No se pudo guardar el testimonio.';
+    } finally {
+      submit.disabled = false;
+    }
+  });
+  return load(true);
+}
